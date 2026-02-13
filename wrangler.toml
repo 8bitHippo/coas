@@ -1,0 +1,8 @@
+name = "coas-test-results-uploader"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[[r2_buckets]]
+binding = "TEST_RESULTS_BUCKET"
+bucket_name = "your-r2-bucket-name"
+preview_bucket_name = "your-r2-bucket-name"
